@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "871200564650",
+    "firebase_url": "https://pmob083-3dd88-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob083-3dd88",
+    "storage_bucket": "pmob083-3dd88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871200564650:android:ac1a8409729b83a981b7d3",
+        "android_client_info": {
+          "package_name": "com.prak8.husna.pmob8_087"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1ujTKhSb3ppYcBvrAy24mWnqD_ZvKmRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
